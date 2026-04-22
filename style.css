@@ -1,0 +1,167 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+
+body{
+
+    background: #222;
+    color: #fff;
+ font-family: system-ui;
+    max-width: 1200px;
+    margin: 0 auto;  
+    width: 80%; 
+}
+
+.head{
+    text-align: center;
+    text-transform: uppercase;
+    margin: 10px 0;
+
+}
+
+input{
+    width: 100%;
+    height: 30px;
+    outline: none;
+    border: none;
+    background: #111;
+    margin: 4px 0;
+    border-radius: 4px;
+  padding: 4px;
+  color: #fff;
+}
+
+input:focus{
+    background: #000;
+    transform: scale(1.1);
+}
+
+
+
+.price input{
+    width: 20%;
+}
+
+table {
+    width: 100%;
+    text-align: center;
+    margin: 10px 0;
+    border-collapse: collapse; /* لإزالة الفراغات المزدوجة بين الحدود */
+    background-color: #111; /* لون خلفية الجدول */
+    color: white;
+    border-radius: 10px;
+    overflow: hidden; /* لضمان ظهور الحواف المستديرة */
+}
+
+table th {
+    text-transform: uppercase;
+    padding: 15px;
+    background-color: #0084ff; /* لون رأس الجدول (أزرق مثل الأزرار) */
+    font-size: 14px;
+}
+
+table td {
+    padding: 12px;
+    border-bottom: 1px solid #333; /* خط بسيط للفصل بين المنتجات */
+}
+
+/* تأثير عند تمرير الماوس على الصف (Hover) */
+table tbody tr:hover {
+    background-color: #222;
+    transition: 0.3s;
+}
+
+/* تنسيق أزرار التحديث والحذف داخل الجدول */
+table button {
+    width: 80px;
+    padding: 5px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    color: white;
+    font-size: 12px;
+    transition: 0.5s;
+}
+
+#update {
+    background-color: #0040ff;
+}
+
+#delete {
+    background-color: #a00;
+}
+
+table button:hover {
+    letter-spacing: 1px; /* تأثير بسيط عند الوقوف على الزر */
+}
+
+/* #total{
+    background: #a00d02;
+    padding: 5px 2px;
+    border-radius: 4px;
+    font-weight: bold; 
+    font-size: 1.2rem; 
+    text-align: right; 
+   
+
+}*/
+
+#total::after{
+    content:  'TOTAL : ';
+     font-size: 18px;
+     font-weight: bold;
+} 
+
+button{
+    width: 100%;
+    height: 30px;
+    border: none;
+    cursor: pointer;
+    background: #0290cc;
+    color: #fff;
+    border-radius: 20px;
+    transition: 0.5s;
+    
+}
+
+button:hover{
+    background: #024a69;
+    letter-spacing: 1px;
+}
+
+.search-btns{
+    display: flex;
+    justify-content: space-between;
+
+}
+.search-btns button{
+    width: 45%;
+   
+}
+
+table{
+
+    width: 100%;
+    text-align: center;
+    margin-top: 10px;
+   
+}
+
+table th{
+    text-transform: uppercase;
+}
+
+#deleteAll
+{
+    margin: 20px;
+
+
+}
+
+#bt{
+
+    width: 20;
+}
